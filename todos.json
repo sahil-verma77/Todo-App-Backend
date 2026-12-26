@@ -19,19 +19,5 @@
     "description": "Desc 3",
     "isCompleted": false,
     "createdAt": 1798302175678
-  },
-  {
-    "id": "714f16ee-a244-4b59-9de5-2bb8559bdf81",
-    "title": "Title 4",
-    "description": "Desc 4",
-    "isCompleted": false,
-    "createdAt": 1798312694150
-  },
-  {
-    "id": "55a7276c-ea43-4359-b09e-0bdfdc3195bf",
-    "title": "Yoooo updated afd",
-    "description": "Desc 4",
-    "isCompleted": true,
-    "createdAt": 1798312780045
   }
 ]
